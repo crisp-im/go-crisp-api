@@ -159,13 +159,14 @@ type HelpdeskTreeData struct {
 
 // HelpdeskTreeEntry mapping
 type HelpdeskTreeEntry struct {
-	Type     *string                     `json:"type,omitempty"`
-	Slug     *string                     `json:"slug,omitempty"`
-	Ordered  *bool                       `json:"ordered,omitempty"`
-	Title    *string                     `json:"title,omitempty"`
-	State    *HelpdeskTreeState          `json:"state,omitempty"`
-	Author   *HelpdeskTreeMetadataAuthor `json:"author,omitempty"`
-	Children *[]HelpdeskTreeEntry        `json:"children,omitempty"`
+	Type      *string                     `json:"type,omitempty"`
+	Slug      *string                     `json:"slug,omitempty"`
+	Ordered   *bool                       `json:"ordered,omitempty"`
+	Title     *string                     `json:"title,omitempty"`
+	State     *HelpdeskTreeState          `json:"state,omitempty"`
+	Author    *HelpdeskTreeMetadataAuthor `json:"author,omitempty"`
+	Children  *[]HelpdeskTreeEntry        `json:"children,omitempty"`
+	UpdatedAt *uint64                     `json:"updated_at,omitempty"`
 }
 
 // HelpdeskTreeState mapping
@@ -199,6 +200,7 @@ type HelpdeskTreeMetadata struct {
 	Author      *HelpdeskTreeMetadataAuthor `json:"author,omitempty"`
 	Color       *string                     `json:"color,omitempty"`
 	Image       *string                     `json:"image,omitempty"`
+	UpdatedAt   *uint64                     `json:"updated_at,omitempty"`
 }
 
 // HelpdeskTreeMetadataAuthor mapping
