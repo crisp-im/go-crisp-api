@@ -222,12 +222,13 @@ type PeopleSuggestedEventDelete struct {
 
 // PeopleProfileUpdateCard mapping
 type PeopleProfileUpdateCard struct {
-	Email    string                    `json:"email,omitempty"`
-	Person   *PeopleProfileCardPerson  `json:"person,omitempty"`
-	Company  *PeopleProfileCardCompany `json:"company,omitempty"`
-	Segments *[]string                 `json:"segments,omitempty"`
-	Notepad  string                    `json:"notepad,omitempty"`
-	Active   uint64                    `json:"active,omitempty"`
+	Email     string                    `json:"email,omitempty"`
+	Person    *PeopleProfileCardPerson  `json:"person,omitempty"`
+	Company   *PeopleProfileCardCompany `json:"company,omitempty"`
+	Segments  *[]string                 `json:"segments,omitempty"`
+	Notepad   string                    `json:"notepad,omitempty"`
+	Active    uint64                    `json:"active,omitempty"`
+	CreatedAt uint64                    `json:"created_at,omitempty"`
 }
 
 // PeopleEventAdd mapping
