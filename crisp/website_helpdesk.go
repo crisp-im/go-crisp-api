@@ -280,6 +280,7 @@ type HelpdeskSettingsAppearance struct {
 	Logos           *HelpdeskSettingsAppearanceLogos      `json:"logos,omitempty"`
 	Banner          *string                               `json:"banner,omitempty"`
 	Design          *string                               `json:"design,omitempty"`
+	Designs         *[]string                             `json:"designs,omitempty"`
 	Categories      *HelpdeskSettingsAppearanceCategories `json:"categories,omitempty"`
 	PopularSearches *map[string][]string                  `json:"popular_searches,omitempty"`
 }
