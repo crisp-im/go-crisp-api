@@ -340,7 +340,15 @@ type HelpdeskSettingsService struct {
 
 // HelpdeskSettingsInclude mapping
 type HelpdeskSettingsInclude struct {
-	HTML *string `json:"html,omitempty"`
+	HTML    *string                          `json:"html,omitempty"`
+	Scripts *[]HelpdeskSettingsIncludeScript `json:"scripts,omitempty"`
+}
+
+// HelpdeskSettingsIncludeScript mapping
+type HelpdeskSettingsIncludeScript struct {
+	Title   *string `json:"title,omitempty"`
+	Enabled *bool   `json:"enabled,omitempty"`
+	Code    *string `json:"code,omitempty"`
 }
 
 // HelpdeskSettingsAccess mapping
