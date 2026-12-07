@@ -342,10 +342,18 @@ type HelpdeskSettingsService struct {
 type HelpdeskSettingsInclude struct {
 	HTML    *string                          `json:"html,omitempty"`
 	Scripts *[]HelpdeskSettingsIncludeScript `json:"scripts,omitempty"`
+	Styles  *[]HelpdeskSettingsIncludeStyle  `json:"styles,omitempty"`
 }
 
 // HelpdeskSettingsIncludeScript mapping
 type HelpdeskSettingsIncludeScript struct {
+	Title   *string `json:"title,omitempty"`
+	Enabled *bool   `json:"enabled,omitempty"`
+	Code    *string `json:"code,omitempty"`
+}
+
+// HelpdeskSettingsIncludeStyle mapping
+type HelpdeskSettingsIncludeStyle struct {
 	Title   *string `json:"title,omitempty"`
 	Enabled *bool   `json:"enabled,omitempty"`
 	Code    *string `json:"code,omitempty"`
