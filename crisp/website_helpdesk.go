@@ -321,7 +321,6 @@ type HelpdeskSettingsSection struct {
 type HelpdeskSettingsBehavior struct {
 	FrequentlyRead     *bool `json:"frequently_read,omitempty"`
 	ShowCategoryImages *bool `json:"show_category_images,omitempty"`
-	ShowCategoryIcons  *bool `json:"show_category_icons,omitempty"`
 	ShowChatbox        *bool `json:"show_chatbox,omitempty"`
 	AskFeedback        *bool `json:"ask_feedback,omitempty"`
 	ServeMarkdown      *bool `json:"serve_markdown,omitempty"`
