@@ -282,12 +282,25 @@ type HelpdeskSettingsAppearance struct {
 	Design          *string                               `json:"design,omitempty"`
 	Designs         *[]string                             `json:"designs,omitempty"`
 	Categories      *HelpdeskSettingsAppearanceCategories `json:"categories,omitempty"`
+	Footer          *HelpdeskSettingsAppearanceFooter     `json:"footer,omitempty"`
 	PopularSearches *map[string][]string                  `json:"popular_searches,omitempty"`
 }
 
 // HelpdeskSettingsAppearanceCategories mapping
 type HelpdeskSettingsAppearanceCategories struct {
 	Cards *string `json:"cards,omitempty"`
+}
+
+// HelpdeskSettingsAppearanceFooter mapping
+type HelpdeskSettingsAppearanceFooter struct {
+	Buttons *[]HelpdeskSettingsAppearanceFooterButton `json:"buttons,omitempty"`
+}
+
+// HelpdeskSettingsAppearanceFooterButton mapping
+type HelpdeskSettingsAppearanceFooterButton struct {
+	Type   *string            `json:"type,omitempty"`
+	URL    *string            `json:"url,omitempty"`
+	Labels *map[string]string `json:"labels,omitempty"`
 }
 
 // HelpdeskSettingsAppearanceColor mapping
