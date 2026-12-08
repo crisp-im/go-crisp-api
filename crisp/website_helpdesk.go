@@ -299,7 +299,7 @@ type HelpdeskSettingsAppearanceFooter struct {
 // HelpdeskSettingsAppearanceFooterButton mapping
 type HelpdeskSettingsAppearanceFooterButton struct {
 	Type   *string            `json:"type,omitempty"`
-	URL    *string            `json:"url,omitempty"`
+	URLs   *map[string]string `json:"urls,omitempty"`
 	Labels *map[string]string `json:"labels,omitempty"`
 }
 
