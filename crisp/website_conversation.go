@@ -178,6 +178,7 @@ type ConversationMessage struct {
 	Read        *string                                `json:"read,omitempty"`
 	Delivered   *string                                `json:"delivered,omitempty"`
 	Ignored     *map[string]ConversationMessageIgnored `json:"ignored,omitempty"`
+	Delivery    *[]ConversationMessageDelivery         `json:"delivery,omitempty"`
 	Edited      *bool                                  `json:"edited,omitempty"`
 	Translated  *bool                                  `json:"translated,omitempty"`
 	Automated   *bool                                  `json:"automated,omitempty"`
@@ -304,6 +305,14 @@ type ConversationMessagePreviewInformation struct {
 type ConversationMessageIgnored struct {
 	Type   *string `json:"type,omitempty"`
 	Reason *string `json:"reason,omitempty"`
+}
+
+// ConversationMessageDelivery mapping
+type ConversationMessageDelivery struct {
+	Channel   *string `json:"channel,omitempty"`
+	Delivered *bool   `json:"delivered,omitempty"`
+	Reason    *string `json:"reason,omitempty"`
+	Timestamp *uint64 `json:"timestamp,omitempty"`
 }
 
 // ConversationMessageUser mapping

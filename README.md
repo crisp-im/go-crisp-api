@@ -628,6 +628,8 @@ Available events are listed below:
     * `message:acknowledge:delivered`
   * **Message Acknowledge Ignored**:
     * `message:acknowledge:ignored`
+  * **Message Acknowledge Delivery**:
+    * `message:acknowledge:delivery`
   * **Message Notify Unread Send**:
     * `message:notify:unread:send`
   * **Message Notify Unread Received**:
