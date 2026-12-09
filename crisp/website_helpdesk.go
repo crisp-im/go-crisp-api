@@ -311,9 +311,10 @@ type HelpdeskSettingsAppearanceColor struct {
 
 // HelpdeskSettingsAppearanceLogos mapping
 type HelpdeskSettingsAppearanceLogos struct {
-	Favicon *string `json:"favicon,omitempty"`
-	Header  *string `json:"header,omitempty"`
-	Footer  *string `json:"footer,omitempty"`
+	Favicon        *string `json:"favicon,omitempty"`
+	Header         *string `json:"header,omitempty"`
+	HeaderInverted *string `json:"header_inverted,omitempty"`
+	Footer         *string `json:"footer,omitempty"`
 }
 
 // HelpdeskSettingsLocalization mapping
