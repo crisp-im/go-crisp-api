@@ -281,6 +281,7 @@ type HelpdeskSettingsAppearance struct {
 	Banner          *string                               `json:"banner,omitempty"`
 	Design          *string                               `json:"design,omitempty"`
 	Designs         *[]string                             `json:"designs,omitempty"`
+	Animations      *bool                                 `json:"animations,omitempty"`
 	Categories      *HelpdeskSettingsAppearanceCategories `json:"categories,omitempty"`
 	Footer          *HelpdeskSettingsAppearanceFooter     `json:"footer,omitempty"`
 	PopularSearches *map[string][]string                  `json:"popular_searches,omitempty"`
