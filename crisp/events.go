@@ -451,6 +451,14 @@ type EventsReceiveSessionSetBlock struct {
 	IsBlocked *bool `json:"is_blocked"`
 }
 
+// EventsReceiveSessionSetLock maps session:set_lock
+type EventsReceiveSessionSetLock struct {
+	EventsGeneric
+	EventsSessionGeneric
+	IsLocked *bool   `json:"is_locked"`
+	LocksAt  *uint64 `json:"locks_at"`
+}
+
 // EventsReceiveSessionSetSegments maps session:set_segments
 type EventsReceiveSessionSetSegments struct {
 	EventsGeneric
@@ -712,15 +720,24 @@ type EventsReceiveMessageComposeReceiveUser struct {
 type EventsReceiveMessageAcknowledge struct {
 	EventsGeneric
 	EventsSessionGeneric
-	Origin       *string                                 `json:"origin"`
-	Fingerprints *[]int                                  `json:"fingerprints"`
-	Details      *EventsReceiveMessageAcknowledgeDetails `json:"details,omitempty"`
+	Origin       *string                                  `json:"origin"`
+	Fingerprints *[]int                                   `json:"fingerprints"`
+	Details      *EventsReceiveMessageAcknowledgeDetails  `json:"details,omitempty"`
+	Delivery     *EventsReceiveMessageAcknowledgeDelivery `json:"delivery,omitempty"`
 }
 
 // EventsReceiveMessageAcknowledgeDetails maps message:acknowledge:*/details
 type EventsReceiveMessageAcknowledgeDetails struct {
 	Type   *string `json:"type"`
 	Reason *string `json:"reason"`
+}
+
+// EventsReceiveMessageAcknowledgeDelivery maps message:acknowledge:delivery/delivery
+type EventsReceiveMessageAcknowledgeDelivery struct {
+	Channel   *string `json:"channel"`
+	Delivered *bool   `json:"delivered"`
+	Reason    *string `json:"reason,omitempty"`
+	Timestamp *uint64 `json:"timestamp"`
 }
 
 // EventsReceiveMessageNotify maps message:notify:*
@@ -1033,6 +1050,11 @@ func (evt EventsReceiveSessionSetState) String() string {
 
 // String returns the string representation of EventsReceiveSessionSetBlock
 func (evt EventsReceiveSessionSetBlock) String() string {
+	return Stringify(evt)
+}
+
+// String returns the string representation of EventsReceiveSessionSetLock
+func (evt EventsReceiveSessionSetLock) String() string {
 	return Stringify(evt)
 }
 

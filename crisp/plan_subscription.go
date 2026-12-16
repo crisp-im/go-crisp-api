@@ -30,6 +30,7 @@ type PlanSubscription struct {
 	Website        *PlanSubscriptionWebsite `json:"website,omitempty"`
 	CouponRedeemed *bool                    `json:"coupon_redeemed,omitempty"`
 	CardID         *string                  `json:"card_id,omitempty"`
+	Currency       *string                  `json:"currency,omitempty"`
 	Owner          *PlanSubscriptionOwner   `json:"owner,omitempty"`
 }
 
