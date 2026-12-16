@@ -200,6 +200,7 @@ type HelpdeskTreeMetadata struct {
 	Author      *HelpdeskTreeMetadataAuthor `json:"author,omitempty"`
 	Color       *string                     `json:"color,omitempty"`
 	Image       *string                     `json:"image,omitempty"`
+	Icon        *string                     `json:"icon,omitempty"`
 	UpdatedAt   *uint64                     `json:"updated_at,omitempty"`
 }
 
@@ -278,9 +279,32 @@ type HelpdeskSettings struct {
 
 // HelpdeskSettingsAppearance mapping
 type HelpdeskSettingsAppearance struct {
-	Color  *HelpdeskSettingsAppearanceColor `json:"color,omitempty"`
-	Logos  *HelpdeskSettingsAppearanceLogos `json:"logos,omitempty"`
-	Banner *string                          `json:"banner,omitempty"`
+	Color           *HelpdeskSettingsAppearanceColor      `json:"color,omitempty"`
+	Logos           *HelpdeskSettingsAppearanceLogos      `json:"logos,omitempty"`
+	Banner          *string                               `json:"banner,omitempty"`
+	Design          *string                               `json:"design,omitempty"`
+	Designs         *[]string                             `json:"designs,omitempty"`
+	Animations      *string                               `json:"animations,omitempty"`
+	Categories      *HelpdeskSettingsAppearanceCategories `json:"categories,omitempty"`
+	Footer          *HelpdeskSettingsAppearanceFooter     `json:"footer,omitempty"`
+	PopularSearches *map[string][]string                  `json:"popular_searches,omitempty"`
+}
+
+// HelpdeskSettingsAppearanceCategories mapping
+type HelpdeskSettingsAppearanceCategories struct {
+	Cards *string `json:"cards,omitempty"`
+}
+
+// HelpdeskSettingsAppearanceFooter mapping
+type HelpdeskSettingsAppearanceFooter struct {
+	Buttons *[]HelpdeskSettingsAppearanceFooterButton `json:"buttons,omitempty"`
+}
+
+// HelpdeskSettingsAppearanceFooterButton mapping
+type HelpdeskSettingsAppearanceFooterButton struct {
+	Type   *string            `json:"type,omitempty"`
+	URLs   *map[string]string `json:"urls,omitempty"`
+	Labels *map[string]string `json:"labels,omitempty"`
 }
 
 // HelpdeskSettingsAppearanceColor mapping
@@ -291,9 +315,10 @@ type HelpdeskSettingsAppearanceColor struct {
 
 // HelpdeskSettingsAppearanceLogos mapping
 type HelpdeskSettingsAppearanceLogos struct {
-	Favicon *string `json:"favicon,omitempty"`
-	Header  *string `json:"header,omitempty"`
-	Footer  *string `json:"footer,omitempty"`
+	Favicon        *string `json:"favicon,omitempty"`
+	Header         *string `json:"header,omitempty"`
+	HeaderInverted *string `json:"header_inverted,omitempty"`
+	Footer         *string `json:"footer,omitempty"`
 }
 
 // HelpdeskSettingsLocalization mapping
@@ -333,7 +358,23 @@ type HelpdeskSettingsService struct {
 
 // HelpdeskSettingsInclude mapping
 type HelpdeskSettingsInclude struct {
-	HTML *string `json:"html,omitempty"`
+	HTML    *string                          `json:"html,omitempty"`
+	Scripts *[]HelpdeskSettingsIncludeScript `json:"scripts,omitempty"`
+	Styles  *[]HelpdeskSettingsIncludeStyle  `json:"styles,omitempty"`
+}
+
+// HelpdeskSettingsIncludeScript mapping
+type HelpdeskSettingsIncludeScript struct {
+	Title   *string `json:"title,omitempty"`
+	Enabled *bool   `json:"enabled,omitempty"`
+	Code    *string `json:"code,omitempty"`
+}
+
+// HelpdeskSettingsIncludeStyle mapping
+type HelpdeskSettingsIncludeStyle struct {
+	Title   *string `json:"title,omitempty"`
+	Enabled *bool   `json:"enabled,omitempty"`
+	Code    *string `json:"code,omitempty"`
 }
 
 // HelpdeskSettingsAccess mapping
