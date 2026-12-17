@@ -54,10 +54,12 @@ type WebsiteSettingsInbox struct {
 
 // WebsiteSettingsEmails mapping
 type WebsiteSettingsEmails struct {
-	Rating     *bool `json:"rating,omitempty"`
-	Transcript *bool `json:"transcript,omitempty"`
-	Trackers   *bool `json:"trackers,omitempty"`
-	JunkFilter *bool `json:"junk_filter,omitempty"`
+	Rating            *bool   `json:"rating,omitempty"`
+	Transcript        *bool   `json:"transcript,omitempty"`
+	TranscriptTrigger *string `json:"transcript_trigger,omitempty"`
+	TranscriptDelay   *uint32 `json:"transcript_delay,omitempty"`
+	Trackers          *bool   `json:"trackers,omitempty"`
+	JunkFilter        *bool   `json:"junk_filter,omitempty"`
 }
 
 // WebsiteSettingsChatbox mapping
@@ -67,6 +69,9 @@ type WebsiteSettingsChatbox struct {
 	ConversationsNudge     *bool     `json:"conversations_nudge,omitempty"`
 	ConversationsLock      *string   `json:"conversations_lock,omitempty"`
 	ConversationsLockDelay *uint32   `json:"conversations_lock_delay,omitempty"`
+	RatingRequest          *bool     `json:"rating_request,omitempty"`
+	RatingRequestTrigger   *string   `json:"rating_request_trigger,omitempty"`
+	RatingRequestDelay     *uint32   `json:"rating_request_delay,omitempty"`
 	WaitGame               *bool     `json:"wait_game,omitempty"`
 	WebsiteLogo            *bool     `json:"website_logo,omitempty"`
 	LastOperatorFace       *bool     `json:"last_operator_face,omitempty"`
@@ -153,10 +158,12 @@ type WebsiteSettingsUpdateInbox struct {
 
 // WebsiteSettingsUpdateEmails mapping
 type WebsiteSettingsUpdateEmails struct {
-	Rating     bool `json:"rating,omitempty"`
-	Transcript bool `json:"transcript,omitempty"`
-	Trackers   bool `json:"trackers,omitempty"`
-	JunkFilter bool `json:"junk_filter,omitempty"`
+	Rating            bool    `json:"rating,omitempty"`
+	Transcript        bool    `json:"transcript,omitempty"`
+	TranscriptTrigger string  `json:"transcript_trigger,omitempty"`
+	TranscriptDelay   *uint32 `json:"transcript_delay,omitempty"`
+	Trackers          bool    `json:"trackers,omitempty"`
+	JunkFilter        bool    `json:"junk_filter,omitempty"`
 }
 
 // WebsiteSettingsUpdateChatbox mapping
@@ -166,6 +173,9 @@ type WebsiteSettingsUpdateChatbox struct {
 	ConversationsNudge     bool      `json:"conversations_nudge,omitempty"`
 	ConversationsLock      string    `json:"conversations_lock,omitempty"`
 	ConversationsLockDelay *uint32   `json:"conversations_lock_delay,omitempty"`
+	RatingRequest          bool      `json:"rating_request,omitempty"`
+	RatingRequestTrigger   string    `json:"rating_request_trigger,omitempty"`
+	RatingRequestDelay     *uint32   `json:"rating_request_delay,omitempty"`
 	WaitGame               bool      `json:"wait_game,omitempty"`
 	WebsiteLogo            bool      `json:"website_logo,omitempty"`
 	LastOperatorFace       bool      `json:"last_operator_face,omitempty"`

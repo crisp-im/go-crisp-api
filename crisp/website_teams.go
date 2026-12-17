@@ -32,6 +32,7 @@ type WebsiteTeamItem struct {
 	Name      *string   `json:"name,omitempty"`
 	Emoji     *string   `json:"emoji,omitempty"`
 	Operators *[]string `json:"operators,omitempty"`
+	RoleID    *string   `json:"role_id,omitempty"`
 }
 
 // String returns the string representation of WebsiteTeam

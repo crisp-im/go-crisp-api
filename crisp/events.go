@@ -221,6 +221,13 @@ type EventsReceiveSessionRequestInitiated struct {
 	EventsSessionGeneric
 }
 
+// EventsReceiveSessionRequestFeedback maps session:request:feedback
+type EventsReceiveSessionRequestFeedback struct {
+	EventsGeneric
+	EventsWebsiteGeneric
+	EventsSessionGenericUnbound
+}
+
 // EventsReceiveSessionSetEmail maps session:set_email
 type EventsReceiveSessionSetEmail struct {
 	EventsGeneric
@@ -970,6 +977,11 @@ func (evt EventsReceiveSessionUpdateVerify) String() string {
 
 // String returns the string representation of EventsReceiveSessionRequestInitiated
 func (evt EventsReceiveSessionRequestInitiated) String() string {
+	return Stringify(evt)
+}
+
+// String returns the string representation of EventsReceiveSessionRequestFeedback
+func (evt EventsReceiveSessionRequestFeedback) String() string {
 	return Stringify(evt)
 }
 

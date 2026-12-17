@@ -514,6 +514,8 @@ Available events are listed below:
     * `session:update_verify`
   * **Session Request Initiated**:
     * `session:request:initiated`
+  * **Session Request Feedback**:
+    * `session:request:feedback`
   * **Session Set Email**:
     * `session:set_email`
   * **Session Set Phone**:
