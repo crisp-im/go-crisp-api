@@ -269,6 +269,7 @@ type HelpdeskSettingsData struct {
 type HelpdeskSettings struct {
 	Name         *string                       `json:"name,omitempty"`
 	Appearance   *HelpdeskSettingsAppearance   `json:"appearance,omitempty"`
+	Metadata     *HelpdeskSettingsMetadata     `json:"metadata,omitempty"`
 	Localization *HelpdeskSettingsLocalization `json:"localization,omitempty"`
 	Section      *HelpdeskSettingsSection      `json:"section,omitempty"`
 	Behavior     *HelpdeskSettingsBehavior     `json:"behavior,omitempty"`
@@ -342,6 +343,12 @@ type HelpdeskSettingsAppearanceLogos struct {
 	Header         *string `json:"header,omitempty"`
 	HeaderInverted *string `json:"header_inverted,omitempty"`
 	Footer         *string `json:"footer,omitempty"`
+}
+
+// HelpdeskSettingsMetadata mapping
+type HelpdeskSettingsMetadata struct {
+	Descriptions *map[string]string `json:"descriptions,omitempty"`
+	Image        *string            `json:"image,omitempty"`
 }
 
 // HelpdeskSettingsLocalization mapping
