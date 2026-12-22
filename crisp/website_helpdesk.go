@@ -288,6 +288,7 @@ type HelpdeskSettingsAppearance struct {
 	Animations      *string                               `json:"animations,omitempty"`
 	Fonts           *string                               `json:"fonts,omitempty"`
 	Categories      *HelpdeskSettingsAppearanceCategories `json:"categories,omitempty"`
+	Footer          *HelpdeskSettingsAppearanceFooter     `json:"footer,omitempty"`
 	Links           *HelpdeskSettingsAppearanceLinks      `json:"links,omitempty"`
 	Strings         *map[string]map[string]string         `json:"strings,omitempty"`
 	PopularSearches *map[string][]string                  `json:"popular_searches,omitempty"`
@@ -298,23 +299,27 @@ type HelpdeskSettingsAppearanceCategories struct {
 	Cards *string `json:"cards,omitempty"`
 }
 
-// HelpdeskSettingsAppearanceLinks mapping
-type HelpdeskSettingsAppearanceLinks struct {
-	ContactButtons *[]HelpdeskSettingsAppearanceLinksContactButton `json:"contact_buttons,omitempty"`
-	HeaderLogo     *HelpdeskSettingsAppearanceLinksLogo            `json:"header_logo,omitempty"`
-	HeaderButton   *HelpdeskSettingsAppearanceLinksButton          `json:"header_button,omitempty"`
-	SidebarButton  *HelpdeskSettingsAppearanceLinksButton          `json:"sidebar_button,omitempty"`
-	FooterLogo     *HelpdeskSettingsAppearanceLinksLogo            `json:"footer_logo,omitempty"`
+// HelpdeskSettingsAppearanceFooter mapping
+type HelpdeskSettingsAppearanceFooter struct {
+	Buttons *[]HelpdeskSettingsAppearanceFooterButton `json:"buttons,omitempty"`
 }
 
-// HelpdeskSettingsAppearanceLinksContactButton mapping
-type HelpdeskSettingsAppearanceLinksContactButton struct {
+// HelpdeskSettingsAppearanceFooterButton mapping
+type HelpdeskSettingsAppearanceFooterButton struct {
 	Type    *string            `json:"type,omitempty"`
 	Visible *bool              `json:"visible,omitempty"`
 	Icon    *string            `json:"icon,omitempty"`
 	Labels  *map[string]string `json:"labels,omitempty"`
 	URLs    *map[string]string `json:"urls,omitempty"`
 	NewTab  *bool              `json:"new_tab,omitempty"`
+}
+
+// HelpdeskSettingsAppearanceLinks mapping
+type HelpdeskSettingsAppearanceLinks struct {
+	HeaderLogo    *HelpdeskSettingsAppearanceLinksLogo   `json:"header_logo,omitempty"`
+	HeaderButton  *HelpdeskSettingsAppearanceLinksButton `json:"header_button,omitempty"`
+	SidebarButton *HelpdeskSettingsAppearanceLinksButton `json:"sidebar_button,omitempty"`
+	FooterLogo    *HelpdeskSettingsAppearanceLinksLogo   `json:"footer_logo,omitempty"`
 }
 
 // HelpdeskSettingsAppearanceLinksButton mapping
