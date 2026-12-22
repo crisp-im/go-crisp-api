@@ -18,7 +18,7 @@ import (
 )
 
 const (
-	libraryVersion               = "5.1.0"
+	libraryVersion               = "5.2.0"
 	defaultRestEndpointURL       = "https://api.crisp.chat/v1/"
 	userAgent                    = "go-crisp-api/" + libraryVersion
 	acceptContentType            = "application/json"
