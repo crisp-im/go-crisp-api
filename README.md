@@ -83,6 +83,8 @@ Refer directly to [the library source code](https://github.com/crisp-im/go-crisp
 * #### **Website Base**
   * **Check If Website Exists**: [Reference](https://docs.crisp.chat/references/rest-api/v1/#check-if-website-exists)
     * `client.Website.CheckWebsiteExists(domain string) (*Response, error)`
+  * **Check If Website Can Be Accessed**: [Reference](https://docs.crisp.chat/references/rest-api/v1/#check-if-website-can-be-accessed)
+    * `client.Website.CheckWebsiteCanBeAccessed(websiteID string) (*Response, error)`
   * **Get A Website**: [Reference](https://docs.crisp.chat/references/rest-api/v1/#get-a-website)
     * `client.Website.GetWebsite(websiteID string) (*Website, *Response, error)`
 

@@ -38,6 +38,14 @@ func (service *WebsiteService) CheckWebsiteExists(domain string) (*Response, err
 	return service.client.Do(req, nil)
 }
 
+// CheckWebsiteCanBeAccessed checks if given website exists, and can be accessed with your authentication token.
+func (service *WebsiteService) CheckWebsiteCanBeAccessed(websiteID string) (*Response, error) {
+	url := fmt.Sprintf("website/%s", websiteID)
+	req, _ := service.client.NewRequest("HEAD", url, nil)
+
+	return service.client.Do(req, nil)
+}
+
 // GetWebsite resolves an existing website information.
 func (service *WebsiteService) GetWebsite(websiteID string) (*Website, *Response, error) {
 	url := fmt.Sprintf("website/%s", websiteID)

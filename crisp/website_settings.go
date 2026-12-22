@@ -106,6 +106,7 @@ type WebsiteSettingsChatbox struct {
 	HelpdeskNavigate       *string   `json:"helpdesk_navigate,omitempty"`
 	StatusHealthDead       *bool     `json:"status_health_dead,omitempty"`
 	CheckDomain            *bool     `json:"check_domain,omitempty"`
+	Presentation           *string   `json:"presentation,omitempty"`
 	ColorTheme             *string   `json:"color_theme,omitempty"`
 	ColorMode              *string   `json:"color_mode,omitempty"`
 	LayoutTheme            *string   `json:"layout_theme,omitempty"`
@@ -210,6 +211,7 @@ type WebsiteSettingsUpdateChatbox struct {
 	HelpdeskNavigate       string    `json:"helpdesk_navigate,omitempty"`
 	StatusHealthDead       bool      `json:"status_health_dead,omitempty"`
 	CheckDomain            bool      `json:"check_domain,omitempty"`
+	Presentation           string    `json:"presentation,omitempty"`
 	ColorTheme             string    `json:"color_theme,omitempty"`
 	ColorMode              string    `json:"color_mode,omitempty"`
 	LayoutTheme            string    `json:"layout_theme,omitempty"`
