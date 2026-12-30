@@ -163,6 +163,9 @@ type HelpdeskTreeEntry struct {
 	Slug      *string                     `json:"slug,omitempty"`
 	Ordered   *bool                       `json:"ordered,omitempty"`
 	Title     *string                     `json:"title,omitempty"`
+	Icon      *string                     `json:"icon,omitempty"`
+	URL       *string                     `json:"url,omitempty"`
+	Empty     *bool                       `json:"empty,omitempty"`
 	State     *HelpdeskTreeState          `json:"state,omitempty"`
 	Author    *HelpdeskTreeMetadataAuthor `json:"author,omitempty"`
 	Children  *[]HelpdeskTreeEntry        `json:"children,omitempty"`
@@ -201,6 +204,8 @@ type HelpdeskTreeMetadata struct {
 	Color       *string                     `json:"color,omitempty"`
 	Image       *string                     `json:"image,omitempty"`
 	Icon        *string                     `json:"icon,omitempty"`
+	URL         *string                     `json:"url,omitempty"`
+	Home        *string                     `json:"home,omitempty"`
 	UpdatedAt   *uint64                     `json:"updated_at,omitempty"`
 }
 
